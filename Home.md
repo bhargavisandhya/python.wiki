@@ -3,6 +3,7 @@
 # **Lab Assignment 1**
 
 # **Auther:** Bhargavi Sandhya Podile
+# **CLASS ID:**
 # **Colleg Id:** 16252976
 # **OBJECTIVE:**
 The fundamental point of the lab work is to make a presentation to some essential ideas in Python dialect like: 
@@ -68,7 +69,7 @@ IDE: PyCharm
 In this program, we actualize secret word approval to check whether the watchword meets the security necessities or not. 
 At first we announce the unique images list. Later we call a variable and information the secret word into it. Presently we check for different conditions to coordinate with the security necessities. We utilize isdigit() capacity to confirm whether there are numbers in secret word, islower() capacity to check whether there are any lowercase letters, isupper() capacity to confirm whether there are any capitalized letters, len() capacity to get the length and check for the required length.
 
-# **PROGRAMME-2**
+# **PROGRAM-2**
 ![](https://github.com/bhargavisandhya/python/blob/master/LAB-1/DOCUMENTATION/py%202.PNG)
  
 At first we would pronounce a capacity to perform different tasks on strings. To invert the string that we have taken as information, we utilize '::- 1' which would make us the framework to peruse the string from the last list of each word in the string till the primary list of each word in the string. This would print the switch if the entered string. Presently to print longest word, we would perform straight examination utilizing the lengths of each word in the string. We would at first announce a variable and after that continue putting away the lengths of the words and contrasting it and the later ones and after that refresh if the word length is more prominent than the past one. At that point print the word comparing to the word with the longest length. 
