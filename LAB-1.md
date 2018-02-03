@@ -93,10 +93,15 @@ In the initial segment of the task, we have composed a program in Pycharm, for a
 This usage has a few constraints because of program scope. We have confined a few sections to static based recovery, making it not achievable for new arrangement of qualities. On the off chance that we perform dynamic based, at that point we can perform activities all the more proficiently.
 
 # **REFERENCES:**
+
 stackoverflow-password check
+
 stackoverflow-longest word
+
 geekforgeeks-reverse word
+
 geekforgeeks-triplet sum zero
+
 stackoverflow-string compare
 
 
